@@ -1,0 +1,58 @@
+[
+  {
+    "userId": "user-001",
+    "displayName": "Bayern Fan",
+    "favouriteClubs": [
+      { "clubId": "T01", "engagementCount": 142 }
+    ],
+    "followedPlayers": [
+      { "personId": "P10001", "engagementCount": 87 },
+      { "personId": "P10002", "engagementCount": 74 },
+      { "personId": "P10004", "engagementCount": 61 }
+    ],
+    "watchedMatches": [
+      { "matchId": "M2425-001", "engagementCount": 18 },
+      { "matchId": "M2425-002", "engagementCount": 15 },
+      { "matchId": "M2425-003", "engagementCount": 22 },
+      { "matchId": "M2425-006", "engagementCount": 11 },
+      { "matchId": "M2425-009", "engagementCount": 19 }
+    ],
+    "contentPreferences": {
+      "goals": 95,
+      "skills": 78,
+      "interviews": 23,
+      "tactics": 31,
+      "atmosphere": 44
+    },
+    "preferredPositions": ["ST", "CAM"]
+  },
+  {
+    "userId": "user-002",
+    "displayName": "BVB Freiburg Fan",
+    "favouriteClubs": [
+      { "clubId": "T04", "engagementCount": 98 },
+      { "clubId": "T07", "engagementCount": 71 }
+    ],
+    "followedPlayers": [
+      { "personId": "P10005", "engagementCount": 82 },
+      { "personId": "P10007", "engagementCount": 65 },
+      { "personId": "P10006", "engagementCount": 58 }
+    ],
+    "watchedMatches": [
+      { "matchId": "M2425-002", "engagementCount": 14 },
+      { "matchId": "M2425-004", "engagementCount": 20 },
+      { "matchId": "M2425-007", "engagementCount": 17 },
+      { "matchId": "M2425-006", "engagementCount": 25 },
+      { "matchId": "M2425-010", "engagementCount": 13 },
+      { "matchId": "M2425-008", "engagementCount": 16 }
+    ],
+    "contentPreferences": {
+      "goals": 88,
+      "skills": 42,
+      "interviews": 35,
+      "tactics": 29,
+      "atmosphere": 91
+    },
+    "preferredPositions": ["ST", "LW"]
+  }
+]

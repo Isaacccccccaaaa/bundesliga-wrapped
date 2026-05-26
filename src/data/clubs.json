@@ -1,0 +1,50 @@
+[
+  {
+    "clubId": "T01",
+    "name": "FC Bayern München",
+    "shortName": "Bayern",
+    "primaryColor": "#DC052D",
+    "secondaryColor": "#0066B2",
+    "accentColor": "#FFFFFF",
+    "foundingYear": 1900,
+    "stadiumName": "Allianz Arena",
+    "stadiumCapacity": 75024,
+    "city": "München"
+  },
+  {
+    "clubId": "T04",
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "primaryColor": "#FDE100",
+    "secondaryColor": "#000000",
+    "accentColor": "#FFFFFF",
+    "foundingYear": 1909,
+    "stadiumName": "Signal Iduna Park",
+    "stadiumCapacity": 81365,
+    "city": "Dortmund"
+  },
+  {
+    "clubId": "T07",
+    "name": "SC Freiburg",
+    "shortName": "Freiburg",
+    "primaryColor": "#E30613",
+    "secondaryColor": "#000000",
+    "accentColor": "#FFFFFF",
+    "foundingYear": 1904,
+    "stadiumName": "Europa-Park Stadion",
+    "stadiumCapacity": 34700,
+    "city": "Freiburg im Breisgau"
+  },
+  {
+    "clubId": "T09",
+    "name": "Bayer 04 Leverkusen",
+    "shortName": "Leverkusen",
+    "primaryColor": "#E32221",
+    "secondaryColor": "#000000",
+    "accentColor": "#FFFFFF",
+    "foundingYear": 1904,
+    "stadiumName": "BayArena",
+    "stadiumCapacity": 30210,
+    "city": "Leverkusen"
+  }
+]
